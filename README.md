@@ -1,6 +1,15 @@
-# DevelopersHub Corporation - AI/ML Engineering Internship Project Portfolio
+<div align="center">
 
-## Introduction
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0%3A373B44%2C100%3A4286F4&amp;height=200&amp;section=header&amp;fontColor=ffffff&amp;animation=fadeIn&amp;text=AI%2FML%20Internship%20Portfolio&amp;fontSize=42&amp;fontAlignY=36&amp;desc=Five%20ML%20tasks%20from%20EDA%20to%20an%20LLM%20chatbot&amp;descSize=17&amp;descAlignY=58" alt="AI/ML Internship Portfolio"/>
+
+<img src="https://img.shields.io/badge/Tasks-5-2ea44f?style=for-the-badge" alt="Tasks: 5"/>
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&amp;logo=scikitlearn&amp;logoColor=white" alt="scikit-learn"/> <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&amp;logo=pandas&amp;logoColor=white" alt="pandas"/> <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&amp;logo=jupyter&amp;logoColor=white" alt="Jupyter"/>
+
+</div>
+
+---
+## 👋 Introduction
 
 This repository documents the projects completed during my AI/ML Engineering Internship at DevelopersHub Corporation. The tasks cover a diverse range of machine learning concepts, from fundamental data analysis and classical regression/classification to modern applications of Large Language Models (LLMs) through prompt engineering.
 
@@ -8,7 +17,7 @@ Each project is self-contained in its respective folder, including the source Ju
 
 ---
 
-## Table of Contents
+## 📑 Table of Contents
 1.  [Task 1: Exploring and Visualizing the Iris Dataset](#task-1-exploring-and-visualizing-the-iris-dataset)
 2.  [Task 2: Stock Price Prediction (Short-Term)](./#task-2-stock-price-prediction-short-term)
 3.  [Task 3: Heart Disease Prediction](./#task-3-heart-disease-prediction)
@@ -17,7 +26,7 @@ Each project is self-contained in its respective folder, including the source Ju
 
 ---
 
-## Task 1: Exploring and Visualizing the Iris Dataset
+## 🧪 Task 1: Exploring and Visualizing the Iris Dataset
 
 -   **Objective:** To perform a foundational Exploratory Data Analysis (EDA) on the classic Iris dataset to understand its structure and identify key feature relationships.
 -   **Methodology:**
@@ -32,7 +41,7 @@ Each project is self-contained in its respective folder, including the source Ju
 
 ---
 
-## Task 2: Stock Price Prediction (Short-Term)
+## 🧪 Task 2: Stock Price Prediction (Short-Term)
 
 -   **Objective:** To build a time-series regression model to predict the next day's closing price for Apple Inc. (AAPL) stock.
 -   **Methodology:**
@@ -48,7 +57,7 @@ Each project is self-contained in its respective folder, including the source Ju
 
 ---
 
-## Task 3: Heart Disease Prediction
+## 🧪 Task 3: Heart Disease Prediction
 
 -   **Objective:** To develop and optimize a robust binary classification model to predict the presence of heart disease.
 -   **Methodology:**
@@ -66,7 +75,7 @@ Each project is self-contained in its respective folder, including the source Ju
 
 ---
 
-## Task 4: General Health Query Chatbot
+## 🧪 Task 4: General Health Query Chatbot
 
 -   **Objective:** To build a conversational AI using a Large Language Model (LLM) that can answer general health questions in a safe and helpful manner.
 -   **Methodology:**
@@ -82,7 +91,7 @@ Each project is self-contained in its respective folder, including the source Ju
 
 ---
 
-## Task 6: House Price Prediction
+## 🧪 Task 6: House Price Prediction
 
 -   **Objective:** To create a regression model to predict house prices based on property features from the King County House Sales dataset.
 -   **Methodology:**
@@ -100,7 +109,7 @@ Each project is self-contained in its respective folder, including the source Ju
 
 ---
 
-## Internship Summary and Key Takeaways
+## 🏁 Internship Summary and Key Takeaways
 
 This portfolio of projects demonstrates a comprehensive journey through key areas of modern AI and Machine Learning. The tasks progressed from fundamental data analysis to complex model optimization and the practical application of Large Language Models.
 
@@ -112,3 +121,11 @@ This portfolio of projects demonstrates a comprehensive journey through key area
 -   **Problem-Solving and Debugging:** Successfully navigating and resolving complex, real-world challenges related to poor data quality and difficult software environments.
 
 The successful completion of these tasks has provided a robust, hands-on foundation in the end-to-end machine learning lifecycle. I am confident in my ability to approach new AI/ML problems with a structured, analytical, and results-oriented mindset.
+
+---
+
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0%3A373B44%2C100%3A4286F4&amp;height=110&amp;section=footer&amp;fontColor=ffffff&amp;animation=fadeIn" alt="footer"/>
+
+</div>
